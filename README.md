@@ -1,10 +1,9 @@
 # La Grotte de la Gargouille dorée
 
-Aventure OSR indépendante du système, pour un groupe de bas niveau.
+Aventure OSR pour un groupe de bas niveau.
 
-Traduction française non officielle, réalisée avec l’aide d’une IA, de [*Grotto of the Golden Gargoyle*](https://pocket-sized-perils.itch.io/grotto-of) de Brendan Barnett.
-
-> **Droits.** L’œuvre originale est sous droits réservés (© Brendan Barnett). Aucune licence de réutilisation n’est accordée ici. Ne pas diffuser sans l’accord de l’auteur.
+Traduction française non officielle de [*Grotto of the Golden Gargoyle*](https://pocket-sized-perils.itch.io/grotto-of) de Brendan Barnett.
+> **Droits.** L’œuvre originale est sous droits réservés (© Brendan Barnett). Aucune licence de réutilisation n’est accordée ici.
 
 ## Sommaire
 
@@ -24,11 +23,13 @@ Traduction française non officielle, réalisée avec l’aide d’une IA, de [*
 - [Tables](05-tables.md) : les murs, les gobelins
 - [Notes de traduction](NOTES-TRADUCTION.md)
 
+
 ## Crédits de l’édition originale
-
 *The Grotto of the Golden Gargoyle* · Pocket Perils, 2025.
-
 **Conception, mise en page, illustrations et cartographie** — Brendan Barnett.  
 **Conseils** — Adrian Auld, Jim Batt, Ben McKenzie, Jordan Head et Zachary Herberger.  
 **Relecture** — Ben Mckenzie.  
 **Tests de jeu** — Adrian Auld, Jim Batt, Ben Batt, Brad Hill, Murray Lorden, Sam Mummmery, Adam Whitehead et Hayden Whitehead.
+
+## Note de traduction
+Traduction réalisée par mes soins, avec l'aide de DeepL et de ChatGPT pour le premier jet, puis relue et retravaillée.
