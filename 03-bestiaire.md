@@ -27,12 +27,12 @@ Les caractéristiques qui suivent vous aideront à adapter l’aventure au syst�
 
 Lent et silencieux. Sa coquille obstrue les passages étroits et les escaliers. S’il accule quelque chose de chaud, il y goûte de sa radule dentée. Sa coquille est couverte de graffitis. En voici quelques-uns.
 
-1. Bloc-de-Morve é passé par là
-2. Du sang contre de l’or !
-3. Poulet-Belette était… *(une traînée rend la suite illisible)*
-4. Ci-gît Poulet-Belette.
+1. Bloc-de-Morve é passé par la
+2. Du sang contre 2 l’or !
+3. Poulet-Belette était… *(traînée indéchiffrable)*
+4. R.I.P Poulet-Belette.
 
-**PV** très élevés · **Déf.** cuir, plates une fois rentré dans sa coquille  
+**PV** très élevés · **Déf.** cuir / plates une fois rentré dans sa coquille  
 **Dép.** 4,5 m (peut grimper aux murs et au plafond)  
 **Att.** morsure (dég. de hache de bataille).
 
@@ -49,13 +49,11 @@ Les gobelins de la Grotte ont de mauvaises fréquentations (à savoir tous les a
 
 **Chevalier spectral.** Immatériel. A des opinions très arrêtées sur tout. Sur sa cuirasse figure une silhouette plongée dans une rivière. Il appartient à l’ordre sacré qui emprisonna Karthras ici jadis.
 
-Il peut bénir ou améliorer un objet de façon permanente, ou encore révéler un secret, pour peu qu’on le persuade que les aventuriers satisfont à ses exigences très strictes en matière de vertu. Par exemple…
-
-« Point de poisson les jours de lessive ! »
+Il peut bénir ou améliorer un objet de façon permanente, ou encore révéler un secret, pour peu qu’on le persuade que les aventuriers satisfont à ses exigences très strictes en matière de vertu. Par exemple… « Point de poisson les jours de lessive ! »
 
 ### Karthras le Froid
 
-**Esprit.** Patient comme un crocodile. Se fait très bien passer pour une chouette épée magique.
+**Esprit.** Patient comme un crocodile. Sait très bien se faire passer pour une épée magique.
 
 ### Queue-de-Lézard
 
@@ -64,7 +62,7 @@ Les autres gobelins le gardent sous clé et lui font essayer les potions de Cabo
 **PV** moyens · **Déf.** cuir · **Dép.** 12 m  
 **Att.** une par bras, selon le nombre qu’il en a sur le moment.
 
-À chaque round, ses PV restants doublent, sans dépasser son maximum. Si une attaque tranchante (épée, hache, etc.) lui inflige des dégâts, il perd un bras qui repousse aussitôt.
+À chaque round, ses PV restants sont multipliés par 2, sans dépasser son maximum. Si une attaque tranchante (épée, hache, etc.) lui inflige des dégâts, il perd un bras qui repousse aussitôt.
 
 | 1d4 | Ce qui repousse |
 |---|---|
@@ -79,17 +77,17 @@ Les autres gobelins le gardent sous clé et lui font essayer les potions de Cabo
 Il tenait un alambic clandestin dans un camp de mineurs voisin. Les gobelins l’ont mis au travail. Il doit trouver le moyen de préparer des potions d’ailes de chauve-souris sans l’effet pétrifiant et chercher un remède à la malédiction.
 
 **PV** faibles · Tout le reste dans la moyenne.  
-**Sur lui** un surin dissimulé, enduit de poison de faucheur. Les dégâts du poison commencent à 1d4 et augmentent d’une taille de dé par tour jusqu’au d20.
+**Sur lui** un surin dissimulé, enduit de poison de faucheur. Les dégâts du poison commencent à 1d4 et augmentent à chaque tour jusqu’à 1d20 *(ex. : tour 1 : 1d4 ; tour 2 : 1d5 ; tour 3 : 1d6, etc.)*.
 
 ### Sériph
 
-Cheffe des Serviteurs de Karthras. Plus fine que les autres, elle est prête à négocier avec qui il faudra ou à l’assassiner si nécessaire.
+Cheffe des Serviteurs de Karthras. Plus maligne que les autres, elle est prête à négocier avec qui il faudra ou à l’assassiner si nécessaire.
 
 Mêmes caractéristiques que les [Serviteurs de Karthras](#serviteurs-de-karthras), avec des **PV** moyens. Peut aussi lancer *Dague de glace* (à distance, dég. de dague).
 
 ### Serviteurs de Karthras
 
-**Violette, Horace et Nektor.** Trois pauvres types qui rêvent de devenir vampires, en quête du tombeau de Karthras le Froid (zone 8). Deux accompagnent Sériph pendant qu’elle négocie avec Orteils-de-Pierre. Le troisième explore la Grotte sous forme de brume.
+**Violette, Horace et Nektor.** Trois pauvres bougres qui rêvent de devenir vampires, en quête du tombeau de Karthras le Froid *([zone 8](02-grotte.md#8a. Les portes de bronze))*. Deux accompagnent Sériph pendant qu’elle négocie avec Orteils-de-Pierre. Le troisième explore la Grotte sous forme de brume.
 
 **PV** moyens · **Déf.** aucune · **Dép.** 12 m  
 **Att.** dague.
@@ -98,14 +96,14 @@ Mêmes caractéristiques que les [Serviteurs de Karthras](#serviteurs-de-karthra
 
 ### Orteils-de-Pierre
 
-Au contact des champignons de sang, il lui a poussé des ailes pour de bon. Hélas, elle se change lentement en pierre, en commençant par les orteils. Rusée, impitoyable et bien décidée à trouver un remède.
+Au contact des champignons de sang, des ailes lui sont poussé pour de bon. Hélas, elle se change lentement en pierre, en commençant par les orteils. Rusée, impitoyable et bien décidée à trouver un remède.
 
 **PV** moyens · **Déf.** comme une cotte de mailles · **Dép.** 15 m en vol  
 **Att.** deux cimeterres (2 × dég. d’épée).
 
 ### Armure de chevalier vampire
 
-Implacable machine à tuer, d’un gothique très chic. Pas particulièrement agile, mais mortelle de près.
+Implacable machine à tuer avec un style gothique très chic. Pas particulièrement agile, mais mortelle quand on est trop près.
 
 **PV** élevés · **Déf.** plates · **Dép.** 6 m  
 **Att.** gantelet-faux (dég. de hache de bataille, jusqu’à deux cibles adjacentes).
