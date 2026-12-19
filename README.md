@@ -32,3 +32,6 @@ Traduction française non officielle de [*Grotto of the Golden Gargoyle*](https:
 
 ## Note de traduction
 Traduction réalisée par mes soins, avec l'aide de DeepL et de ChatGPT pour le premier jet, puis relue et retravaillée.
+
+## Conversions
+Des notes de conversions pour Cairn (rédigées par Yochai Gal) sont disponibles sur ce [Repo](https://github.com/yochaigal/cairn/blob/bab55adeafb6eaa3f8c1ab96e89f4a408973e60e/adventures/conversions/grotto-of-the-golden-gargoyle.md) :
