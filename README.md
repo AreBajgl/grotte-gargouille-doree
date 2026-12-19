@@ -21,7 +21,6 @@ Traduction française non officielle de [*Grotto of the Golden Gargoyle*](https:
 - [Bestiaire](03-bestiaire.md) : caractéristiques, monstres et PNJ
 - [Trésors](04-tresors.md)
 - [Tables](05-tables.md) : les murs, les gobelins
-- [Notes de traduction](NOTES-TRADUCTION.md)
 
 
 ## Crédits de l’édition originale
