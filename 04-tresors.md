@@ -2,7 +2,7 @@
 
 ## Potion d’ailes de chauve-souris
 
-*Zones 7 et 6. Les gobelins en ont aussi sur eux.*
+*[zone 7](#7-la-fosse) et [6](#6-la-grotte-de-la-cuisine). Les gobelins en ont aussi sur eux.*
 
 Des ailes vous poussent et vous permettent de voler pendant **30 minutes**. Vous avez **1 chance sur 4** de contracter la malédiction de pétrification.
 
