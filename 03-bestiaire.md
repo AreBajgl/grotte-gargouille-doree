@@ -87,7 +87,7 @@ Mêmes caractéristiques que les [Serviteurs de Karthras](#serviteurs-de-karthra
 
 ### Serviteurs de Karthras
 
-**Violette, Horace et Nektor.** Trois pauvres bougres qui rêvent de devenir vampires, en quête du tombeau de Karthras le Froid *([zone 8](02-grotte.md#8a. Les portes de bronze))*. Deux accompagnent Sériph pendant qu’elle négocie avec Orteils-de-Pierre. Le troisième explore la Grotte sous forme de brume.
+**Violette, Horace et Nektor.** Trois pauvres bougres qui rêvent de devenir vampires, en quête du tombeau de Karthras le Froid *([zone 8](#8a-les-portes-de-bronze)*). Deux accompagnent Sériph pendant qu’elle négocie avec Orteils-de-Pierre. Le troisième explore la Grotte sous forme de brume.
 
 **PV** moyens · **Déf.** aucune · **Dép.** 12 m  
 **Att.** dague.
