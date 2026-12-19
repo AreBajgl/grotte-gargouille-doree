@@ -1,6 +1,6 @@
 # La Grotte
 
-**Lumière.** Les zones 4, 6 et 8b sont éclairées à la lueur des flammes. La lumière du jour pénètre en partie dans les zones 1, 3 et 7. Un peu de lumière filtre de la zone 4 jusque dans la zone 7. Ailleurs, il fait noir.
+**Lumière.** Les [zones 4](#4-le-sanctuaire-de-la-gargouille-dorée), [6](#6-la-grotte-cuisine) et [8b](#8b-le-tombeau-de-karthras-le-froid) sont éclairées à la lueur des flammes. La lumière du jour pénètre en partie dans les [zones 1](#1-la-salle-aux-pointes), [3](#3-la-sellerie-des-chauves-souris) et [7](#7-la-fosse). Un peu de lumière filtre de la [zone 4](#4-le-sanctuaire-de-la-gargouille-dorée) jusque dans la [zone 7](#7-la-fosse). Ailleurs, il fait noir.
 
 **Hauteur sous plafond.** Sauf indication contraire, comptez 3 m dans les passages et les tunnels, 4,5 m dans les salles et les cavernes.
 
@@ -12,9 +12,9 @@
 | ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1    | Deux [Gobelins](03-bestiaire.md#gobelins) chassent les rats et les insectes. Chacun a 50 % de chances d’avoir une potion d’ailes de chauve-souris. Voir [Qui est ce gobelin ?](05-tables.md#qui-est-ce-gobelin-).                        |
 | 2    | Un [Escargot carnivore géant](03-bestiaire.md#escargot-carnivore-géant) émerge du point d’eau le plus proche, en quête de charognes.                                                                                      |
-| 3    | Deux [Serviteurs de Karthras](03-bestiaire.md#serviteurs-de-karthras) cherchent la zone 8. Les négociations avec Orteils-de-Pierre en zone 4 sont terminées. Il y a 50 % de chances que [Sériph](03-bestiaire.md#sériph) soit l’un des deux. |
+| 3    | Deux [Serviteurs de Karthras](03-bestiaire.md#serviteurs-de-karthras) cherchent la [zone 8](#8a-les-portes-de-bronze). Les négociations avec Orteils-de-Pierre en [zone 4](#4-le-sanctuaire-de-la-gargouille-dorée) sont terminées. Il y a 50 % de chances que [Sériph](03-bestiaire.md#sériph) soit l’un des deux. |
 | 4    | [Queue-de-Lézard](03-bestiaire.md#queue-de-lézard) s’est échappé de sa cage ! Voir [5. Les cryptes](#5-les-cryptes).                                                                                                          |
-| 5    | L’un des Serviteurs de Karthras passe en flottant sous forme de brume, à la recherche de la zone 8.                                                                                |
+| 5    | L’un des Serviteurs de Karthras passe en flottant sous forme de brume, à la recherche de la [zone 8](#8a-les-portes-de-bronze).                                                                                |
 | 6    | [Sire Hector](03-bestiaire.md#sire-hector), le chevalier spectral, patrouille sans relâche dans les cavernes, en attendant la fin de sa garde.                                                               |
 
 ## À l’approche de la Grotte
@@ -37,7 +37,7 @@ Deux portes de pierre scellées, l’une au nord, l’autre à l’ouest. Au-des
 
 **Fouille du sol.** Des pièces de toutes sortes pour un total de 10 po et un [anneau d’argent](04-tresors.md#anneau-dargent) (40 po) sur lequel figure une silhouette humaine plongée dans une rivière.
 
-*Aide visuelle dans le PDF original, p. 13.*
+*Aide visuelle dans le PDF original.*
 
 ### Que se passe-t-il ?
 
@@ -101,7 +101,7 @@ Quiconque plonge pour le récupérer a **1 chance sur 4** de rencontrer l’[esc
 
 Une salle circulaire sous une coupole haute de 6 m. Au centre s’ouvre une fosse de 4,5 m de diamètre. Deux portes de bois, au nord-est et au nord-ouest, toutes deux déverrouillées.
 
-Des [biens dérobés](04-tresors.md#biens-dérobés) s’entassent un peu partout dans la salle. Des rations, des bouteilles de vin (60 po), des pièces (100 po et 160 pa), des traités de médecine, un petit miroir qui reflète la pièce telle qu’elle était une minute plus tôt et la [clé de bronze](04-tresors.md#clé-de-bronze) qui donne accès à la zone 8b.
+Des [biens dérobés](04-tresors.md#biens-dérobés) s’entassent un peu partout dans la salle. Des rations, des bouteilles de vin (60 po), des pièces (100 po et 160 pa), des traités de médecine, un petit miroir qui reflète la pièce telle qu’elle était une minute plus tôt et la [clé de bronze](04-tresors.md#clé-de-bronze) qui donne accès à la [zone 8b](#8b-le-tombeau-de-karthras-le-froid).
 
 Une niche dans le mur nord abrite la [Gargouille dorée](04-tresors.md#gargouille-dorée).
 
@@ -196,7 +196,7 @@ Sur l’autre rive, un crâne gigantesque sculpté à même la paroi est à demi
 | 7 | Une [potion d’ailes de chauve-souris](04-tresors.md#potion-dailes-de-chauve-souris). Fait pousser des ailes de chauve-souris pour 30 minutes, au risque de se changer peu à peu en pierre. |
 | 8 | Une des six pièces de l’armure de chevalier vampire (heaume, torse, deux jambes et deux bras). |
 
-Si l’[armure](03-bestiaire.md#armure-de-chevalier-vampire) de la zone 8a s’anime, celle-ci aussi. Elle va défendre les portes. Les PJ peuvent la porter comme une armure de plates. Si elle s’anime, il leur faudra en disputer le contrôle à chaque **round**.
+Si l’[armure](03-bestiaire.md#armure-de-chevalier-vampire) de la [zone 8a](#8a-les-portes-de-bronze) s’anime, celle-ci aussi. Elle va défendre les portes. Les PJ peuvent la porter comme une armure de plates. Si elle s’anime, il leur faudra en disputer le contrôle à chaque **round**.
 
 ## 8a. Les portes de bronze
 
@@ -206,7 +206,7 @@ Des marches de pierre émergent de l’eau et montent jusqu’à une grande doub
 
 De part et d’autre de la porte, une alcôve. Celle du nord abrite une antique armure de bronze.
 
-**Si l’on force la porte ou que l’on touche au mécanisme de la serrure**, l’armure s’anime et attaque. Même chose pour l’armure manquante, enfouie sous le tas de détritus de la zone 7.
+**Si l’on force la porte ou que l’on touche au mécanisme de la serrure**, l’armure s’anime et attaque. Même chose pour l’armure manquante, enfouie sous le tas de détritus de la [zone 7](#7-la-fosse).
 
 **Armure de chevalier vampire** · **PV** élevés · **Déf.** plates · **Dép.** 6 m  
 **Att.** gantelet-faux (dég. de hache de bataille, jusqu’à deux cibles adjacentes).
