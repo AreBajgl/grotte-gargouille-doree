@@ -32,15 +32,13 @@ Ils s’aperçurent qu’on pouvait tirer de certains champignons de la Grotte u
 
 S’ensuivit une brève période de frasques juvéniles dans les plaines voisines (et peut-être aussi quelques cambriolages et incendies volontaires), jusqu’à ce qu’un effet secondaire se manifeste. Les champignons pétrifient lentement ceux qui les consomment.
 
-Depuis, leur cheffe, **Orteils-de-Pierre** (les gobelins aiment les noms descriptifs), a donné un nouvel objectif à leurs sorties nocturnes. Trouver un remède.
+Depuis, leur cheffe, **Orteils-de-Pierre** (les gobelins aiment les noms descriptifs), a donné un nouvel objectif à leurs sorties nocturnes : Trouver un remède.
 
 ### Il y a quelques jours — Les Serviteurs de Karthras
 
 Même les tyrans assoiffés de sang ont leurs fans.
 
-Des récits faisant état de pillards aux ailes de chauve-souris sont parvenus aux oreilles des Serviteurs de Karthras, qui ont fait le rapprochement avec les histoires qu’on raconte sur le règne du sorcier.
-
-Voilà donc à quoi servaient tous ces tracts et ces forums clandestins !
+Des récits faisant état de pillards aux ailes de chauve-souris sont parvenus aux oreilles des Serviteurs de Karthras, qui ont fait le rapprochement avec les histoires qu’on raconte sur le règne du sorcier. *Voilà donc à quoi servaient tous ces tracts et ces forums clandestins !*
 
 Après avoir localisé la Grotte par triangulation, ils sont arrivés juste avant les aventuriers. Ils se font passer pour des archéologues et proposent quelques cadeaux aux gobelins en échange de l’autorisation de procéder à un bref relevé des cavernes.
 
@@ -72,7 +70,7 @@ En chemin vers les montagnes, les aventuriers entendent dire que des gobelins du
 
 ### Des villageois reconnaissants
 
-À une demi-nuit de vol à la ronde, les habitants seront reconnaissants aux aventuriers d’avoir mis fin aux raids. S’ils ont sauvé Caboche, on ne manquera pas non plus de gnôle pour fêter ça.
+À une demi-nuit de vol à la ronde, les habitants seront reconnaissants aux aventuriers d’avoir mis fin aux raids. S’ils ont sauvé Caboche, les festivités ne manqueront pas de gnôle.
 
 Le bruit court désormais que les aventuriers savent régler les problèmes. De quoi attirer l’attention de gens qui en ont de plus gros encore.
 
